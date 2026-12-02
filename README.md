@@ -12,11 +12,11 @@ I plan to create an integer array with a size of 9 using a named constant called
 
 | Program and test | Values used | Expected results | Actual results | Match or correction |
 |---|---|---|---|---|
-| Reverse — assigned example | [1,4,9,16,9,7,4,9,11] | [11,9,4,7,9,16,9,4,1] | To be recorded | Pending |
-| Reverse — even-length array | [1,2,3,4] with SIZE 4 | [4,3,2,1] | To be recorded | Pending |
-| Reverse — single-element array | [5] with SIZE 1 | [5] | To be recorded | Pending |
-| Reverse — repeated and negative values | [-2,5,-2,8,5] | [5,8,-2,5,-2] | To be recorded | Pending |
-| Reverse — final random array | Original randomly generated array | Reverse of the original array | To be recorded | Pending |
+| Reverse — assigned example | [1,4,9,16,9,7,4,9,11] | [11,9,4,7,9,16,9,4,1] | [11,9,4,7,9,16,9,4,1] | Match |
+| Reverse — even-length array | [1,2,3,4] with SIZE 4 | [4,3,2,1] | [4,3,2,1] | Match |
+| Reverse — single-element array | [5] with SIZE 1 | [5] | [5] | Match |
+| Reverse — repeated and negative values | [-2,5,-2,8,5] | [5,8,-2,5,-2] | [5,8,-2,5,-2] | Match |
+| Reverse — final random array | [4,7,18,16,14,16,7,13,10] | [10,13,7,16,14,16,18,7,4] | [10,13,7,16,14,16,18,7,4] | Match |
 
 ## Explaining my code
 
